@@ -2,8 +2,6 @@
 
 A desktop application for logging freelance work, analyzing earnings, and estimating self-employment taxes. It's built in Python with a SQLite backend, and the analytics are written in SQL so the database does the heavy lifting.
 
-![Dashboard screenshot](docs/dashboard.png)
-
 ## Why I built this
 
 I do freelance work paid both hourly and per task, and I wanted a single place to answer questions a spreadsheet made tedious:
@@ -179,3 +177,4 @@ Rows with both a start and end time are treated as **hourly**. All other rows ar
 - [ ] Move the median calculation to a single window-function query
 - [ ] Add unit tests for import parsing and tax calculations
 - [ ] Update tax tables for the current year
+- [ ] Add Screenshots to the README
